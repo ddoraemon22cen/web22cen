@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-slate-50 text-slate-800 antialiased;
+}
+
+.container-page {
+  @apply mx-auto w-full max-w-5xl px-4 sm:px-6 lg:px-8;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold transition focus:outline-none focus:ring-2 focus:ring-brand-400 focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-60;
+}
+
+.btn-primary {
+  @apply btn bg-brand-600 text-white hover:bg-brand-700;
+}
+
+.btn-ghost {
+  @apply btn border border-slate-300 bg-white text-slate-700 hover:bg-slate-100;
+}
+
+.btn-danger {
+  @apply btn border border-red-200 bg-red-50 text-red-700 hover:bg-red-100;
+}
+
+.field {
+  @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-800 shadow-sm outline-none transition focus:border-brand-500 focus:ring-2 focus:ring-brand-200;
+}
+
+.label {
+  @apply mb-1 block text-sm font-medium text-slate-700;
+}
+
+/* Article typography (no plugin dependency) */
+.article-body {
+  @apply text-[1.0625rem] leading-8 text-slate-700;
+}
+.article-body > * + * {
+  @apply mt-5;
+}
+.article-body h1 {
+  @apply mt-10 text-3xl font-bold tracking-tight text-slate-900;
+}
+.article-body h2 {
+  @apply mt-10 text-2xl font-bold tracking-tight text-slate-900;
+}
+.article-body h3 {
+  @apply mt-8 text-xl font-semibold text-slate-900;
+}
+.article-body p {
+  @apply text-slate-700;
+}
+.article-body a {
+  @apply font-medium text-brand-600 underline underline-offset-2 hover:text-brand-800;
+}
+.article-body ul {
+  @apply list-disc space-y-2 pl-6;
+}
+.article-body ol {
+  @apply list-decimal space-y-2 pl-6;
+}
+.article-body blockquote {
+  @apply border-l-4 border-brand-200 bg-brand-50/60 py-2 pl-4 italic text-slate-700;
+}
+.article-body code {
+  @apply rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[0.9em] text-slate-800;
+}
+.article-body pre {
+  @apply overflow-x-auto rounded-xl bg-slate-900 p-4 text-sm text-slate-100;
+}
+.article-body pre code {
+  @apply bg-transparent p-0 text-inherit;
+}
+.article-body img {
+  @apply mx-auto h-auto max-w-full rounded-xl border border-slate-200;
+}
+.article-body hr {
+  @apply my-10 border-slate-200;
+}
+.article-body table {
+  @apply w-full border-collapse text-sm;
+}
+.article-body th,
+.article-body td {
+  @apply border border-slate-200 px-3 py-2 text-left;
+}
+
+/* TipTap editor */
+.tiptap {
+  @apply min-h-[420px] outline-none;
+}
+.tiptap p.is-editor-empty:first-child::before {
+  @apply pointer-events-none float-left h-0 text-slate-400;
+  content: attr(data-placeholder);
+}
+.tiptap:focus {
+  @apply outline-none;
+}
+
+/* Scrollbar polish */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  @apply rounded-full bg-slate-300;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-400;
+}
